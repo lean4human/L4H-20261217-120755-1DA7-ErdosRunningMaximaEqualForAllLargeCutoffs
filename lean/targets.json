@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-120755-1DA7-ErdosRunningMaximaEqualForAllLargeCutoffs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4327411956fddfe0380f18f9b0e5224d1f7babbcab82cfc8a2082b367f7dbc82",
+      "source": {
+        "revision": "e696dd997df2ca1fa6bc99998e7012c4a9bbf166",
+        "path": "README.md",
+        "sha256": "e6c47dac5a81c04856aa3b0754b87032835ce965b4e06f354ebf083e7cbbe932",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 114 (PDF p. 2), equation (6) and the immediately following phrase “perhaps (6) holds for every sufficiently large x”.",
+        "prior_credit": "Paul Erdős posed the question. Ilia Pauzner formalized its refutation for inclusive cutoffs in Erdos878.erdos_878.parts.iii_eventually."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, define\n$$f(n)=\\sum_{\\substack{p\\mid n\\\\p\\ \\mathrm{prime}}}p^{\\lfloor\\log_p n\\rfloor}.$$\nEach distinct prime divisor $p$ contributes the largest power of $p$ at most $n$.\n\nLet $F(n)$ be the maximum of $\\sum_{a\\in A}a$ over finite sets $A$ of integers with $2\\le a\\le n$ for every $a\\in A$. The elements must be pairwise coprime, and every prime divisor of each element must divide $n$. The empty set is allowed, and $f(1)=F(1)=0$.\n\nFor each natural number $x\\ge 2$, define\n$$m(x)=\\max_{1\\le n<x} f(n),\\qquad M(x)=\\max_{1\\le n<x} F(n).$$\n\nDoes there exist a cutoff $X$ such that these maxima agree for every $x\\ge X$?\n$$\\exists X\\in\\mathbb{N},\\quad X\\ge 2\\ \\land\\ \\bigl(\\forall x\\in\\mathbb{N},\\ x\\ge X\\Rightarrow m(x)=M(x)\\bigr).$$",
+          "title": "Do Erdős’s two running maxima agree for all sufficiently large cutoffs?",
+          "value": "The formal statement asks for a single threshold beyond which the two running maxima always agree. A refutation gives arbitrarily large cutoffs where the maxima differ."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，定义\n$$f(n)=\\sum_{\\substack{p\\mid n\\\\p\\ \\mathrm{prime}}}p^{\\lfloor\\log_p n\\rfloor}.$$\n每个不同的素因子 $p$ 各贡献一项，即$p$ 的非负整数次幂中不超过 $n$ 的最大值。\n\n令 $F(n)$ 为 $\\sum_{a\\in A}a$ 的最大值，其中 $A$ 遍历满足以下条件的有限整数集合。每个 $a\\in A$ 都满足 $2\\le a\\le n$，任意两个不同元素互素，且每个元素的所有素因子都整除 $n$。允许空集，且 $f(1)=F(1)=0$。\n\n对每个自然数 $x\\ge 2$，定义\n$$m(x)=\\max_{1\\le n<x} f(n),\\qquad M(x)=\\max_{1\\le n<x} F(n).$$\n\n是否存在一个截点 $X$，使得对每个 $x\\ge X$，这两个最大值都相等？\n$$\\exists X\\in\\mathbb{N},\\quad X\\ge 2\\ \\land\\ \\bigl(\\forall x\\in\\mathbb{N},\\ x\\ge X\\Rightarrow m(x)=M(x)\\bigr).$$",
+          "title": "埃尔德什的两个累积最大值是否对所有充分大的截点相等？",
+          "value": "该命题询问是否存在一个统一阈值，使得从此阈值起两个累积最大值总是相等。否证给出任意大的反例截点。"
+        }
+      }
+    }
+  }
 }
